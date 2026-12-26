@@ -13,7 +13,7 @@ Karena MPV secara bawaan nggak mendukung skrip Python langsung, di sinilah **Lua
 Intip tampilan Window Buka Video
 
 <details>
-  <summary><b>Klik buat lihat pratinjau Dashboard</b></summary>
+  <summary><b>Klik buat lihat preview-nya</b></summary>
   <br>
   <a href="gambar/window_buka_video.png" target="_blank">
     <img src="gambar/window_buka_video.png" alt="Window Buka Video" width="100%">
