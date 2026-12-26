@@ -48,7 +48,7 @@ sudo pacman -S pyside6
 *(Catatan: Kalau kamu pakai distro lain seperti Ubuntu/Fedora, silakan sesuaikan perintah instalasinya atau install lewat `pip install PySide6`).*
 
 ### 2. Pasang ke Direktori MPV
-Salin seluruh file skrip (Lua, Python, beserta folder *shader*-nya) ke dalam folder konfigurasi MPV kamu:
+Salin seluruh file input.conf, file mpv.conf beserta folder scripts dan folder shader ke dalam folder konfigurasi MPV kamu:
 
 ```text
 ~/.config/mpv/
