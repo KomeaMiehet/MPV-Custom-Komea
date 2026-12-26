@@ -55,8 +55,9 @@ Salin seluruh file skrip (Lua, Python, beserta folder *shader*-nya) ke dalam fol
 ```
 ---
 
-## ⚠️ Disclaimer (Baca Dulu Sebelum Pakai!)
-
+> [!WARNING]
+> **Disclaimer (Baca Dulu Sebelum Pakai!)**
+> 
 > **Repo ini sejatinya dibuat untuk keperluan *backup* pribadi.** 
 > 
 > Semua konfigurasi, *shortcut*, dan pilihan *shader* di dalamnya disesuaikan dengan selera dan spesifikasi laptop saya sendiri. Kalau kamu tertarik buat mencobanya, silakan saja! **Namun, jika terjadi *error*, *crash*, atau masalah apa pun di perangkat kamu setelah menggunakan skrip ini, saya tidak bertanggung jawab ya.** *Use at your own risk!* ✌️
